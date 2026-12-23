@@ -127,6 +127,8 @@
   `rank_bound_identity`；一般共享指标归约仍开放。
 - 已集成 `ATGGeneralY.lean`：证明二站点共享指标乘积、块型 `J⊗I_r`
   和删零行列嵌入接口；任意一般割的组合归约仍开放。
+- 已集成 `ATGGeneralCut.lean`：完成任意有限割的矩阵层 Theorem 2.1
+  归约；剩余 `ATGTensor.Tensor` 抽象 API 桥接。
 - 核对 `tmp/atg/main.tex` 确认 Theorem 2.1 公式为
   `(1-ε²)r (q-log₂(...))/(q+b)`；此前 PDF 抽取导致的印刷公式疑点撤销。
 - 已证 `ATGRankBound.det_row_scale`：行列式行缩放辅助引理。

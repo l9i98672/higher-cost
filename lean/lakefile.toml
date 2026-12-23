@@ -45,6 +45,7 @@ defaultTargets = [
   "ATGDivisibility",
   "ATGAssembly",
   "ATGGeneralY",
+  "ATGGeneralCut",
 ]
 
 [[require]]
@@ -226,4 +227,8 @@ allowNonModules = true
 
 [[lean_lib]]
 name = "ATGGeneralY"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ATGGeneralCut"
 allowNonModules = true

@@ -5,6 +5,12 @@ in `lean/ATGAssembly.lean` (`rank_bound_identity`, general `G`).
 What remains is the general shared-index product `Y` reduction. The text
 below is retained as the assembly record and the proof plan for that step.
 
+**Status update (2026-12-23):** the matrix-level arbitrary finite-cut
+reduction is now proved in `lean/ATGGeneralCut.lean`
+(`rank_bound_generalCut`, `rank_bound_generalCut_prod`). The remaining
+ATGTensor-facing gap is the bridge from `ATGTensor.Tensor` to the explicit
+`SharedFamily`/`cutFlattening` matrix layer.
+
 ## Target (identity flattening)
 
 For `Y = I_r`, write `B = Z + G`, `E = 1 - B`, `s = rank B`, and

@@ -83,3 +83,14 @@ Theorem 16.4 / 16.7 及完整谱函数/数域传递理论均未形式化。
   乘积的完整 Theorem 2.1、删零行列嵌入接口；
 - 任意一般割的组合归约（`RowOK`/`ColOK`、admissible 行列识别）仍未证；
 - 完整代码已集成到 `lean/ATGGeneralY.lean`。
+
+## 8. 任意一般割的矩阵层归约
+
+`general-cut-attempt.md`（task-45）：
+
+- 完成 `ATG.GeneralCut`（553 行）并编译通过；
+- 证明任意有限割的 `rank_bound_generalCut` /
+  `rank_bound_generalCut_prod`，包括 `RowOK`/`ColOK` 等价与
+  `cutFlattening_on_OK`；
+- 仍未与 `ATGTensor.Tensor` 的抽象展开 API 做桥接；
+- 代码已集成到 `lean/ATGGeneralCut.lean`。

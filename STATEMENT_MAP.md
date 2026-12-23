@@ -26,7 +26,7 @@ python -m unittest test_statement_map.py -v
 | Theorem 2.1 rank bound, `Y=I_r, G=0` | `lean/ATGRankBound.lean` | `rank_bound_no_high_error`, `sub_rank_le_frobSq_one_sub` | 已证更强形式 `R ≥ (1-ε²)r`（见文件注释） |
 | Theorem 2.1 determinant/Frobenius tools | `lean/ATGRankBound.lean` | `abs_det_le_frob`, `exists_submatrix_det_ne_zero`, `det_row_scale`, `det_eq_sum_perm`, `det_add_eq_sum_powerset`, `frobSq_eq_zero_iff` | 已证 |
 | Theorem 2.1 divisibility expansion | `lean/ATGDivisibility.lean` | `det_eq_int_mul_pow`, `det_eq_int_mul_zpow`, `pow_le_abs_det` | 已证 |
-| Theorem 2.1 full rank inequality | 未落地 | 需要 minor 选择、Frobenius 上界、取 `log₂` 的拼装 | **未证** |
+| Theorem 2.1 full rank inequality | `lean/ATGGeneralCut.lean` | `rank_bound_generalCut`, `rank_bound_generalCut_prod` | 已证矩阵层/任意有限割；仍缺 `ATGTensor.Tensor` 抽象 API 桥接 |
 | Theorem 2.1, `Y=I_r`, general `G` | `lean/ATGAssembly.lean` | `rank_bound_identity`, `rank_lower_of_minor`, `rank_lower_of_frob_error` | 已证；仍缺一般 `Y` 归约 |
 | Theorem 2.1, block 型 / 二站点割 | `lean/ATGGeneralY.lean` | `rank_bound_of_jBlock`, `rank_bound_of_blockMatrix`, `rank_bound_twoSite`, `rank_bound_of_block_embedding` | 已证；任意一般割仍开放 |
 | Block-tensor toy bridge | `lean/BlockClosure.lean` | `blockTensor_rank`, `blockTensor_row_eq_iff`, `blockTensor_zero_error_rank_bound` | 块型子类已证 |

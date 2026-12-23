@@ -429,6 +429,9 @@ Definition 5.1 的有限见证层。`atg_rank_probe.py` 的有限数值探测
 `G` 的 `rank_bound_identity`。一般共享指标乘积的归约仍未完成。
 `ATGGeneralY.lean` 又完成了块型 `J⊗I_r` 与二站点共享指标乘积的
 完整 Theorem 2.1，以及删零行列嵌入接口；任意一般割仍开放。
+`ATGGeneralCut.lean` 完成任意有限割的矩阵层归约
+（`rank_bound_generalCut` / `rank_bound_generalCut_prod`）；仍缺
+`ATGTensor.Tensor` 抽象 API 与矩阵层展平的桥接。
 后续已补齐 `ATGDivisibility.lean` 的整除展开引理
 （`det_eq_int_mul_pow` / `pow_le_abs_det`）；主定理拼装仍未完成。
 后续还补了 minor 上界工具 `frobSq_submatrix_le` 和

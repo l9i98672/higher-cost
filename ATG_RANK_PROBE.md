@@ -113,3 +113,11 @@ theorem rank_bound_identity
 - 给出删零行列的嵌入接口 `rank_bound_of_block_embedding`。
 
 任意一般割的多站点组合归约仍未完成。
+
+## 任意有限割（矩阵层）
+
+`lean/ATGGeneralCut.lean` 现已证明 `rank_bound_generalCut` 与
+`rank_bound_generalCut_prod`：对任意有限站点集、任意割
+`S1 ⊔ S2 = X` 和 `SharedFamily`，显式展平 `cutFlattening` 满足
+Theorem 2.1 的显示界。剩余工作是把 `ATGTensor.Tensor` 的抽象 API
+桥接到这一矩阵层展平。

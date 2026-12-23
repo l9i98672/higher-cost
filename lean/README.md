@@ -301,6 +301,11 @@ the complete two-site shared-index product case `rank_bound_twoSite_prod`,
 and the zero-row/column embedding interface `rank_bound_of_block_embedding`.
 For arbitrary cuts, the combinatorial flattening-to-block identification
 remains open (see `atg-team/general-y-attempt.md`).
+
+`ATGGeneralCut.lean` completes the matrix-level arbitrary finite-cut reduction
+(`SharedFamily`, `cutFlattening`, admissible row/column equivalences, and
+`rank_bound_generalCut`). The remaining bridge is to the abstract
+`ATGTensor.Tensor` / paper-level `Y` API.
 `blockTensor_row_eq_iff` identifies when two rows of the block tensor are
 equal (exactly when their joint block indices agree).
 For rectangular domains, `blockImageRect` is the corresponding relation
