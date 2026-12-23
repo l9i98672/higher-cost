@@ -132,3 +132,16 @@ Theorem 2.1 的显示界。剩余工作是把 `ATGTensor.Tensor` 的抽象 API
 
 仍未把 `sharedY` 写成 `tensorPower` / `directCopies` / `restrict`
 的代数表达式，也未在 `ATGTensor.lean` 中定义 `D_I(d)`。
+
+## 因子代数已完成
+
+`lean/ATGTensorAlgebra.lean` 定义：
+
+- `sharedD I d`：共享指标因子 `D_I(d)`；
+- `tensorProduct`：有限族张量乘积；
+- `sharedY_eq_tensorProduct`：`sharedY F` 是各因子
+  `sharedD (F.supp ν) (F.dim ν)` 的张量积；
+- `tensorPower_eq_tensorProduct`、`directCopies_eq_directSum`、
+  `tensorPower_restrict` 等连接。
+
+因此任意有限割的共享指标乘积的 Theorem 2.1 value layer 已经完成。

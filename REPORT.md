@@ -436,6 +436,9 @@ Definition 5.1 的有限见证层。`atg_rank_probe.py` 的有限数值探测
 `sharedY`，证明 `cutFlatten_sharedY`、`frobSq_cutFlatten`、
 `rank_bound_generalCut_tensor`。仍缺 `tensorPower`/`directCopies`/
 `restrict` 的代数表达和 `D_I(d)` 定义。
+`ATGTensorAlgebra.lean` 已定义 `D_I(d)`（`sharedD`）与
+`tensorProduct`，并证明 `sharedY_eq_tensorProduct`；Theorem 2.1
+的 value layer 现在覆盖任意有限割的共享指标乘积。
 后续已补齐 `ATGDivisibility.lean` 的整除展开引理
 （`det_eq_int_mul_pow` / `pow_le_abs_det`）；主定理拼装仍未完成。
 后续还补了 minor 上界工具 `frobSq_submatrix_le` 和

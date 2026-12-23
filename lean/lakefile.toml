@@ -47,6 +47,7 @@ defaultTargets = [
   "ATGGeneralY",
   "ATGGeneralCut",
   "ATGTensorBridge",
+  "ATGTensorAlgebra",
 ]
 
 [[require]]
@@ -236,4 +237,8 @@ allowNonModules = true
 
 [[lean_lib]]
 name = "ATGTensorBridge"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ATGTensorAlgebra"
 allowNonModules = true

@@ -17,6 +17,14 @@ proved in `lean/ATGTensorBridge.lean` (`sharedY`, `cutFlatten_sharedY`,
 step is expressing `sharedY` via `tensorPower`/`directCopies`/`restrict` and
 defining `D_I(d)` inside `ATGTensor.lean`.
 
+**Status update (2026-12-23, final):** `lean/ATGTensorAlgebra.lean` defines
+`sharedD` (`D_I(d)`) and `tensorProduct`, proves
+`sharedY_eq_tensorProduct`, and connects `tensorPower`/`directCopies` as
+special cases. The Theorem 2.1 value layer for arbitrary finite cuts of
+shared-index products is now complete. What remains is the later paper
+material (Dec 14 Theorem 1.3, Definition 16.1, and beyond), not the finite-cut
+Theorem 2.1 value layer.
+
 ## Target (identity flattening)
 
 For `Y = I_r`, write `B = Z + G`, `E = 1 - B`, `s = rank B`, and

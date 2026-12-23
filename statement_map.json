@@ -102,8 +102,8 @@
         "frobSq_cutFlatten",
         "cutFlatten_sharedY"
       ],
-      "status": "partial",
-      "notes": "Matrix-level arbitrary finite-cut theorem and Tensor value-level bridge are proved. Remaining: express sharedY via tensorPower/directCopies/restrict and define D_I(d) inside ATGTensor.lean; LowError is not involved."
+      "status": "formalized",
+      "notes": "Value-level Theorem 2.1 for arbitrary finite cuts of shared-index products is proved. D_I(d) and tensorProduct are in ATGTensorAlgebra.lean (sharedY_eq_tensorProduct). LowError is not involved in this theorem."
     },
     {
       "id": "theorem-2.1-identity-general",

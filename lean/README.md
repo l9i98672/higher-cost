@@ -312,6 +312,11 @@ remains open (see `atg-team/general-y-attempt.md`).
 The remaining algebraic step is to express `sharedY` via
 `tensorPower`/`directCopies`/`restrict` and define `D_I(d)` inside
 `ATGTensor.lean`.
+
+`ATGTensorAlgebra.lean` defines `sharedD` (`D_I(d)`) and `tensorProduct`,
+and proves `sharedY_eq_tensorProduct`; `tensorPower`/`directCopies` are
+connected as special cases. The Theorem 2.1 value layer for shared-index
+products is complete.
 `blockTensor_row_eq_iff` identifies when two rows of the block tensor are
 equal (exactly when their joint block indices agree).
 For rectangular domains, `blockImageRect` is the corresponding relation

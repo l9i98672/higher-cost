@@ -106,3 +106,12 @@ Theorem 16.4 / 16.7 及完整谱函数/数域传递理论均未形式化。
 - 代码已集成到 `lean/ATGTensorBridge.lean`；
 - 剩余：`sharedY` 的 `tensorPower` / `directCopies` / `restrict`
   代数表达与 `D_I(d)` 定义。
+
+## 10. D_I(d) 与张量乘积代数
+
+`tensor-algebra-attempt.md`（task-47）：
+
+- 定义 `sharedD I d`（= `D_I(d)`）与 `tensorProduct`；
+- 证明 `sharedY_eq_tensorProduct` 及 Frobenius 乘积公式；
+- 证明与 `tensorPower` / `directCopies` / `restrict` 的基本连接；
+- 代码已集成到 `lean/ATGTensorAlgebra.lean`。

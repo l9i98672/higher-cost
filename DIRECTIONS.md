@@ -131,6 +131,8 @@
   归约；剩余 `ATGTensor.Tensor` 抽象 API 桥接。
 - 已集成 `ATGTensorBridge.lean`：完成 `Tensor` 值层桥接、Frobenius
   范数桥接和 `sharedY` 的展平；剩余 `tensorPower`/`restrict` 代数表达。
+- 已集成 `ATGTensorAlgebra.lean`：定义 `D_I(d)`/`tensorProduct`，证明
+  `sharedY_eq_tensorProduct`；Theorem 2.1 value layer 完成。
 - 核对 `tmp/atg/main.tex` 确认 Theorem 2.1 公式为
   `(1-ε²)r (q-log₂(...))/(q+b)`；此前 PDF 抽取导致的印刷公式疑点撤销。
 - 已证 `ATGRankBound.det_row_scale`：行列式行缩放辅助引理。
