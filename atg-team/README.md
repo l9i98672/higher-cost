@@ -125,3 +125,13 @@ Theorem 16.4 / 16.7 及完整谱函数/数域传递理论均未形式化。
 - 证明 `scalar_adelic_sum_zero`（λ=1 的标量 adelic 等式）；
 - 主 Theorem 1.3 的 H、局部概率律和期望亏损仍未形式化；
 - 代码已集成到 `lean/AdelicPrelude.lean`。
+
+## 12. 刻度 λ 标量损失与抽象 tensor functional 接口
+
+`adelic-functor-attempt.md`（task-49）：
+
+- 证明任意 λ 的标量损失等式与全素数 `tsum` 版本；
+- 定义 `soft` 与 `TensorFunctional` 抽象接口；
+- 证明 `value_sharedLabel : W * log q`；
+- 未做 placement 几何、mean width 和局部概率律；
+- 代码已集成到 `lean/AdelicFunctor.lean`。

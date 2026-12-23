@@ -322,6 +322,11 @@ products is complete.
 it defines `padicAbs`, proves the rational product formula and
 `scalar_adelic_sum_zero`. The full Dec 14 Theorem 1.3 (geometric functional,
 local probability laws, adelic comparison) remains open.
+
+`AdelicFunctor.lean` adds arbitrary-scale scalar loss identities, the
+`soft` maximum formula, an abstract `TensorFunctional` interface, and the
+shared-label value `W * log q`. Placement geometry and the full Theorem 1.3
+remain open.
 `blockTensor_row_eq_iff` identifies when two rows of the block tensor are
 equal (exactly when their joint block indices agree).
 For rectangular domains, `blockImageRect` is the corresponding relation

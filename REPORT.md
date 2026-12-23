@@ -442,6 +442,9 @@ Definition 5.1 的有限见证层。`atg_rank_probe.py` 的有限数值探测
 `AdelicPrelude.lean` 完成 Dec 14 官方后续的标量预热：有理数 p-adic
 局部绝对值、有限/全素数乘积公式与 `scalar_adelic_sum_zero`。主
 Theorem 1.3 的 H、局部概率律与期望亏损仍未形式化。
+`AdelicFunctor.lean` 进一步证明任意 λ 的标量损失等式，并给出抽象的
+`TensorFunctional` 接口、`soft` 和 `value_sharedLabel : W log q`；
+placement 几何、`W(S)` 定义、局部概率律和 Theorem 1.3 仍开放。
 后续已补齐 `ATGDivisibility.lean` 的整除展开引理
 （`det_eq_int_mul_pow` / `pow_le_abs_det`）；主定理拼装仍未完成。
 后续还补了 minor 上界工具 `frobSq_submatrix_le` 和

@@ -49,6 +49,7 @@ defaultTargets = [
   "ATGTensorBridge",
   "ATGTensorAlgebra",
   "AdelicPrelude",
+  "AdelicFunctor",
 ]
 
 [[require]]
@@ -246,4 +247,8 @@ allowNonModules = true
 
 [[lean_lib]]
 name = "AdelicPrelude"
+allowNonModules = true
+
+[[lean_lib]]
+name = "AdelicFunctor"
 allowNonModules = true

@@ -82,3 +82,10 @@ P_\lambda(T)\le H(T),
 
 这还不是 Theorem 1.3：`H`、局部概率律 `P_λ`、期望亏损与
 数域位点权重都未形式化。
+
+`lean/AdelicFunctor.lean` 继续预热：
+
+- `scalar_loss_eq_zero` / `scalar_loss_tsum_zero`：任意 λ 的标量损失；
+- `soft` 与抽象 `TensorFunctional` 接口；
+- `value_sharedLabel : W * log q`（从直接和规则推出）；
+- 还没有 placement 几何、`W(S)=½∫h_S`、局部概率律或 `H`。

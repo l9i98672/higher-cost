@@ -32,6 +32,7 @@ python -m unittest test_statement_map.py -v
 | Block-tensor toy bridge | `lean/BlockClosure.lean` | `blockTensor_rank`, `blockTensor_row_eq_iff`, `blockTensor_zero_error_rank_bound` | 块型子类已证 |
 | Dec 14 `H`, local laws, Theorem 1.3 | 未落地 | — | **未证** |
 | Dec 14 scalar equality `∑_v -log|c|_v = 0` | `lean/AdelicPrelude.lean` | `padicAbs`, `prod_padicAbs_rat`, `log_product_formula`, `scalar_adelic_sum_zero`, `scalar_adelic_tsum_zero` | λ=1 标量情形已证；完整 Theorem 1.3 仍开放 |
+| Dec 14 Definition 1.2 / shared-label interface | `lean/AdelicFunctor.lean` | `scalar_loss_tsum_zero`, `soft`, `TensorFunctional`, `value_sharedLabel` | 抽象接口与 `W log q` 已证；placement 几何/局部概率律仍开放 |
 | Definition 16.1 polynomial certificate | 未落地 | — | **未证** |
 
 ## 与外部 proof map 的关系

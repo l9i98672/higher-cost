@@ -135,6 +135,9 @@
   `sharedY_eq_tensorProduct`；Theorem 2.1 value layer 完成。
 - 已集成 `AdelicPrelude.lean`：有理数 p-adic 局部值与标量乘法公式；
   下一步是 Dec 14 Theorem 1.3 的几何泛函/概率律/数域位点权重。
+- 已集成 `AdelicFunctor.lean`：任意 λ 标量损失等式与抽象
+  `TensorFunctional`/`value_sharedLabel` 接口；几何 placement 和
+  局部概率律仍未做。
 - 核对 `tmp/atg/main.tex` 确认 Theorem 2.1 公式为
   `(1-ε²)r (q-log₂(...))/(q+b)`；此前 PDF 抽取导致的印刷公式疑点撤销。
 - 已证 `ATGRankBound.det_row_scale`：行列式行缩放辅助引理。

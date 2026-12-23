@@ -176,6 +176,20 @@
       "notes": "Scalar rational product formula and the lambda=1 local loss sum are proved. H, local probability laws, expectations, and the full Theorem 1.3 remain open."
     },
     {
+      "id": "simultaneous-adelic-def12-interface",
+      "source": "OpenAI 2026-12-14, Definition 1.2 and shared-label consequence (DS(q) value)",
+      "lean_file": "lean/AdelicFunctor.lean",
+      "declarations": [
+        "scalar_loss_eq_zero",
+        "scalar_loss_tsum_zero",
+        "soft",
+        "TensorFunctional",
+        "value_sharedLabel"
+      ],
+      "status": "partial",
+      "notes": "Abstract finite tensor-functional interface and the shared-label value W log q are proved, with a real consistency model. Placement geometry, mean width, integral maps, H, local probability laws, and Theorem 1.3 remain open."
+    },
+    {
       "id": "definition-16.1-polynomial-certificate",
       "source": "OpenAI ATG 2026-12-11, Definition 16.1, p.76",
       "source_file": "../tmp/atg/main.tex",
