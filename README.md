@@ -22,6 +22,8 @@ pieces are proved, and keep the source-to-Lean map machine-checkable.
   set-valued/closure side of the repository.
 - [ORIGINALITY.md](ORIGINALITY.md) — honest audit of what is formalization
   versus potentially original research, and candidate original problems.
+- [ORIGINALITY_SEARCH.md](ORIGINALITY_SEARCH.md) — first literature and
+  finite-search pass on those candidates.
 - [INVENTORY.md](INVENTORY.md) — full file inventory and historical context.
 
 ## What is proved here (2026-12-23 snapshot)

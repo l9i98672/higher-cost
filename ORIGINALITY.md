@@ -96,6 +96,19 @@ not yet a complete undecidability theorem.
 Why promising: a real theorem if completed, and the boundary is already
 documented. Risk: substantial computability-theory formalization.
 
+### C5. Price-family collision / deck invariants (new candidate from f2toy)
+
+The f2toy price-family research (`f2toy-model/PRICE_FAMILY_STRUCTURE.md`,
+`PRICE_FAMILY_MIN_EDGES.md`) already has concrete non-isomorphic graph pairs
+with identical induced/connected price multisets and explicit open questions
+about vertex-deleted decks and minimising edge counts. See
+[ORIGINALITY_SEARCH.md](ORIGINALITY_SEARCH.md) for a first assessment.
+
+Why promising: finite, falsifiable, already has data and precise open
+questions. Risk: induced edge-count distributions and graph decks may have
+substantial prior literature; a literature check is required before any
+novelty claim.
+
 ## 4. Recommended first step
 
 Do **not** start by adding more ATG formalization. First run a short
@@ -110,3 +123,16 @@ statement with:
 
 Until that exists, call the early work a **research program**, not a new
 theorem.
+
+## 5. Search update (2026-12-23)
+
+Round 1 literature/finite search is recorded in
+[ORIGINALITY_SEARCH.md](ORIGINALITY_SEARCH.md):
+
+- C1 has direct prior work (Filé–Ranzato on powerset lifting of abstract
+  interpretations);
+- C2 overlaps broad orbit-equivalence literature;
+- C3 finite search shows singleton observations do not determine monotone
+  operators (already at n=2), so it is not a strong novelty target;
+- C5 (f2toy price-family collisions / deck) looks like the most concrete
+  currently available vein, pending a literature check.
