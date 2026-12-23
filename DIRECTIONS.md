@@ -129,6 +129,8 @@
   和删零行列嵌入接口；任意一般割的组合归约仍开放。
 - 已集成 `ATGGeneralCut.lean`：完成任意有限割的矩阵层 Theorem 2.1
   归约；剩余 `ATGTensor.Tensor` 抽象 API 桥接。
+- 已集成 `ATGTensorBridge.lean`：完成 `Tensor` 值层桥接、Frobenius
+  范数桥接和 `sharedY` 的展平；剩余 `tensorPower`/`restrict` 代数表达。
 - 核对 `tmp/atg/main.tex` 确认 Theorem 2.1 公式为
   `(1-ε²)r (q-log₂(...))/(q+b)`；此前 PDF 抽取导致的印刷公式疑点撤销。
 - 已证 `ATGRankBound.det_row_scale`：行列式行缩放辅助引理。

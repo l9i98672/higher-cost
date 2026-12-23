@@ -121,3 +121,14 @@ theorem rank_bound_identity
 `S1 ⊔ S2 = X` 和 `SharedFamily`，显式展平 `cutFlattening` 满足
 Theorem 2.1 的显示界。剩余工作是把 `ATGTensor.Tensor` 的抽象 API
 桥接到这一矩阵层展平。
+
+`lean/ATGTensorBridge.lean` 已完成值层桥接：
+
+- `sharedY`：共享指标乘积张量的 0/1 乘积基公式；
+- `cutFlatten_sharedY`：展平与 `cutFlattening` 相等；
+- `frobSq_cutFlatten` / `norm_cutFlatten`：张量与矩阵的 Frobenius
+  平方/范数相等；
+- `rank_bound_generalCut_tensor`：Tensor 值层的 Theorem 2.1。
+
+仍未把 `sharedY` 写成 `tensorPower` / `directCopies` / `restrict`
+的代数表达式，也未在 `ATGTensor.lean` 中定义 `D_I(d)`。

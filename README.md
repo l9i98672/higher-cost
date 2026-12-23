@@ -24,7 +24,7 @@ pieces are proved, and keep the source-to-Lean map machine-checkable.
 
 ## What is proved here (2026-12-23 snapshot)
 
-The repository has 45 Lean files (Lean 4.36.0 + Mathlib v4.36.0) and
+The repository has 46 Lean files (Lean 4.36.0 + Mathlib v4.36.0) and
 56 Python tests. The ATG-facing highlights are:
 
 | Result | Lean file | Status |
@@ -37,6 +37,7 @@ The repository has 45 Lean files (Lean 4.36.0 + Mathlib v4.36.0) and
 | Theorem 2.1, complete two-site shared-index product | `lean/ATGGeneralY.lean` | Proved: `rank_bound_twoSite_prod` |
 | Zero-row/column embedding for block-type flattenings | `lean/ATGGeneralY.lean` | Proved: `rank_bound_of_block_embedding` |
 | Theorem 2.1, arbitrary finite cut of a shared-index product | `lean/ATGGeneralCut.lean` | Proved matrix-level: `rank_bound_generalCut`, `rank_bound_generalCut_prod` |
+| Theorem 2.1, `ATGTensor.Tensor` value-layer bridge | `lean/ATGTensorBridge.lean` | Proved: `rank_bound_generalCut_tensor`, `frobSq_cutFlatten`, `cutFlatten_sharedY` |
 | Block-tensor closure / rank / cost model | `lean/BlockClosure.lean` | Proved for the block model |
 
 The key identity-flattening statement is:
@@ -56,9 +57,10 @@ theorem rank_bound_identity
 
 ## What is not proved (important)
 
-- The **abstract `ATGTensor.Tensor` / paper-level `Y` API** is not yet bridged
-  to the matrix-level arbitrary-cut theorem in `ATGGeneralCut.lean`; the
-  finite-cut matrix reduction itself is proved.
+- The **`tensorPower` / `directCopies` / `restrict` algebraic expression** of
+  `sharedY` and an explicit definition of the product tensor `D_I(d)` inside
+  `ATGTensor.lean` are still not supplied. The matrix-level and Tensor
+  value-level bridges are proved.
 - **OpenAI 2026-12-14 follow-up** *Simultaneous adelic comparison and
   arithmetic tensor geometry*, Theorem 1.3, is not formalized.
 - **Definition 16.1 polynomial certificates** and the later spectral/number-
@@ -99,6 +101,8 @@ the two central ATG files are `ATGAssembly.lean` and `ATGGeneralY.lean`.
 - `lean/ATGGeneralY.lean` — block-type, two-site, and embedding reductions.
 - `lean/ATGGeneralCut.lean` — arbitrary finite-cut reduction and the
   `SharedFamily`/`cutFlattening` interface.
+- `lean/ATGTensorBridge.lean` — shared-index product tensor, cut flattening,
+  Frobenius norm bridge, and Tensor-value Theorem 2.1.
 - `lean/BlockClosure.lean` — block-tensor closure/cost model.
 - `statement_map` machinery: `statement_map.json`, `verify_statement_map.py`,
   `test_statement_map.py`.

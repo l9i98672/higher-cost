@@ -94,3 +94,15 @@ Theorem 16.4 / 16.7 及完整谱函数/数域传递理论均未形式化。
   `cutFlattening_on_OK`；
 - 仍未与 `ATGTensor.Tensor` 的抽象展开 API 做桥接；
 - 代码已集成到 `lean/ATGGeneralCut.lean`。
+
+## 9. ATGTensor 抽象值层桥接
+
+`tensor-bridge-attempt.md`（task-46）：
+
+- 定义共享指标乘积张量 `sharedY`；
+- 证明 `cutFlatten_sharedY`、`frobSq_cutFlatten`、`norm_cutFlatten`；
+- 证明 Tensor 值层 `rank_bound_generalCut_tensor` /
+  `rank_bound_generalCut_tensor_error`；
+- 代码已集成到 `lean/ATGTensorBridge.lean`；
+- 剩余：`sharedY` 的 `tensorPower` / `directCopies` / `restrict`
+  代数表达与 `D_I(d)` 定义。

@@ -11,6 +11,12 @@ reduction is now proved in `lean/ATGGeneralCut.lean`
 ATGTensor-facing gap is the bridge from `ATGTensor.Tensor` to the explicit
 `SharedFamily`/`cutFlattening` matrix layer.
 
+**Status update (2026-12-23, later):** the Tensor value-level bridge is now
+proved in `lean/ATGTensorBridge.lean` (`sharedY`, `cutFlatten_sharedY`,
+`frobSq_cutFlatten`, `rank_bound_generalCut_tensor`). The remaining algebraic
+step is expressing `sharedY` via `tensorPower`/`directCopies`/`restrict` and
+defining `D_I(d)` inside `ATGTensor.lean`.
+
 ## Target (identity flattening)
 
 For `Y = I_r`, write `B = Z + G`, `E = 1 - B`, `s = rank B`, and

@@ -95,13 +95,15 @@
       "source": "OpenAI ATG 2026-12-11, Theorem 2.1, p.6",
       "source_file": "../tmp/atg/main.tex",
       "source_label": "thm:robust-cut-rank",
-      "lean_file": "lean/ATGGeneralCut.lean",
+      "lean_file": "lean/ATGTensorBridge.lean",
       "declarations": [
-        "rank_bound_generalCut",
-        "rank_bound_generalCut_prod"
+        "rank_bound_generalCut_tensor",
+        "rank_bound_generalCut_tensor_error",
+        "frobSq_cutFlatten",
+        "cutFlatten_sharedY"
       ],
       "status": "partial",
-      "notes": "Matrix-level arbitrary finite-cut reduction is proved via SharedFamily/cutFlattening and rank_bound_of_block_embedding. Remaining bridge: the paper's abstract Tensor/Y API in ATGTensor.lean."
+      "notes": "Matrix-level arbitrary finite-cut theorem and Tensor value-level bridge are proved. Remaining: express sharedY via tensorPower/directCopies/restrict and define D_I(d) inside ATGTensor.lean; LowError is not involved."
     },
     {
       "id": "theorem-2.1-identity-general",

@@ -306,6 +306,12 @@ remains open (see `atg-team/general-y-attempt.md`).
 (`SharedFamily`, `cutFlattening`, admissible row/column equivalences, and
 `rank_bound_generalCut`). The remaining bridge is to the abstract
 `ATGTensor.Tensor` / paper-level `Y` API.
+
+`ATGTensorBridge.lean` supplies that value-level bridge (`sharedY`,
+`cutFlatten_sharedY`, `frobSq_cutFlatten`, `rank_bound_generalCut_tensor`).
+The remaining algebraic step is to express `sharedY` via
+`tensorPower`/`directCopies`/`restrict` and define `D_I(d)` inside
+`ATGTensor.lean`.
 `blockTensor_row_eq_iff` identifies when two rows of the block tensor are
 equal (exactly when their joint block indices agree).
 For rectangular domains, `blockImageRect` is the corresponding relation

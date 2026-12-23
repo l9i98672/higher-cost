@@ -46,6 +46,7 @@ defaultTargets = [
   "ATGAssembly",
   "ATGGeneralY",
   "ATGGeneralCut",
+  "ATGTensorBridge",
 ]
 
 [[require]]
@@ -231,4 +232,8 @@ allowNonModules = true
 
 [[lean_lib]]
 name = "ATGGeneralCut"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ATGTensorBridge"
 allowNonModules = true
