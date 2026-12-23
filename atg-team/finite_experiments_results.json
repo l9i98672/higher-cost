@@ -1,0 +1,2530 @@
+{
+  "total_checks": 1234,
+  "total_passed": 1234,
+  "groups": {
+    "E1_reflexivity": {
+      "checks": 180,
+      "passed": 180,
+      "failures": []
+    },
+    "E2_zero_source": {
+      "checks": 90,
+      "passed": 90,
+      "failures": []
+    },
+    "E3_scalar_scaling": {
+      "checks": 144,
+      "passed": 144,
+      "failures": []
+    },
+    "E3_scalar_scaling_hc_minus_one": {
+      "checks": 126,
+      "passed": 126,
+      "failures": []
+    },
+    "E3b_identity_top": {
+      "checks": 30,
+      "passed": 30,
+      "failures": []
+    },
+    "E3b_identity_top_3x3": {
+      "checks": 4,
+      "passed": 4,
+      "failures": []
+    },
+    "E3d_diagonal_left": {
+      "checks": 12,
+      "passed": 12,
+      "failures": []
+    },
+    "E4_zero_target_criterion": {
+      "checks": 160,
+      "passed": 160,
+      "failures": []
+    },
+    "E5_copy_budget_accept": {
+      "checks": 12,
+      "passed": 12,
+      "failures": []
+    },
+    "E5_copy_budget_reject": {
+      "checks": 9,
+      "passed": 9,
+      "failures": []
+    },
+    "E5_float_large_exponent": {
+      "checks": 3,
+      "passed": 3,
+      "failures": []
+    },
+    "E5_float_exact_agree_table": {
+      "checks": 36,
+      "passed": 36,
+      "failures": []
+    },
+    "E6_high_only": {
+      "checks": 12,
+      "passed": 12,
+      "failures": []
+    },
+    "E6_low_only": {
+      "checks": 6,
+      "passed": 6,
+      "failures": []
+    },
+    "E6_both": {
+      "checks": 2,
+      "passed": 2,
+      "failures": []
+    },
+    "E6_odd_residual": {
+      "checks": 4,
+      "passed": 4,
+      "failures": []
+    },
+    "E6_low_threshold": {
+      "checks": 4,
+      "passed": 4,
+      "failures": []
+    },
+    "E6_fixed_identity_map_3I": {
+      "checks": 4,
+      "passed": 4,
+      "failures": []
+    },
+    "E7_block_diagonal_restriction": {
+      "checks": 6,
+      "passed": 6,
+      "failures": []
+    },
+    "E7_block_scaling": {
+      "checks": 4,
+      "passed": 4,
+      "failures": []
+    },
+    "E7_block_low_error_bypass": {
+      "checks": 2,
+      "passed": 2,
+      "failures": []
+    },
+    "E7_direct_sum_diff_shape_algebra": {
+      "checks": 3,
+      "passed": 3,
+      "failures": []
+    },
+    "E7_direct_sum_diff_shape_checker_accepts": {
+      "checks": 3,
+      "passed": 3,
+      "failures": []
+    },
+    "E7_direct_sum_diff_shape_budget_reject": {
+      "checks": 6,
+      "passed": 6,
+      "failures": []
+    },
+    "E8_mod2_accept_0": {
+      "checks": 1,
+      "passed": 1,
+      "failures": []
+    },
+    "E8_mod2_accept_I2": {
+      "checks": 16,
+      "passed": 16,
+      "failures": []
+    },
+    "E8_mod2_accept_J2": {
+      "checks": 10,
+      "passed": 10,
+      "failures": []
+    },
+    "E8_mod2_accept_E11": {
+      "checks": 10,
+      "passed": 10,
+      "failures": []
+    },
+    "E8_mod2_accept_2I2": {
+      "checks": 1,
+      "passed": 1,
+      "failures": []
+    },
+    "E8_height1_I2_vs_J2": {
+      "checks": 1,
+      "passed": 1,
+      "failures": []
+    },
+    "E8_height1_I2_vs_J2_rejected_at_hc0": {
+      "checks": 1,
+      "passed": 1,
+      "failures": []
+    },
+    "E9_tensor_equality": {
+      "checks": 2,
+      "passed": 2,
+      "failures": []
+    },
+    "E9_tensor_scaling": {
+      "checks": 4,
+      "passed": 4,
+      "failures": []
+    },
+    "E9_tensor_zero_source": {
+      "checks": 2,
+      "passed": 2,
+      "failures": []
+    },
+    "E9_tensor_zero_target": {
+      "checks": 2,
+      "passed": 2,
+      "failures": []
+    },
+    "E9_tensor_diff_format": {
+      "checks": 1,
+      "passed": 1,
+      "failures": []
+    },
+    "E10_height_match_scaling": {
+      "checks": 4,
+      "passed": 4,
+      "failures": []
+    },
+    "E10_height_checker_accepts_at_min": {
+      "checks": 4,
+      "passed": 4,
+      "failures": []
+    },
+    "E10_height_checker_rejects_below_min": {
+      "checks": 4,
+      "passed": 4,
+      "failures": []
+    },
+    "E10_height_agreement_grid": {
+      "checks": 294,
+      "passed": 294,
+      "failures": []
+    },
+    "E10_height_examples": {
+      "checks": 3,
+      "passed": 3,
+      "failures": []
+    },
+    "E11_validation": {
+      "checks": 12,
+      "passed": 12,
+      "failures": []
+    }
+  },
+  "tables": {
+    "scaling_height": [
+      {
+        "a": "2",
+        "checker_height": 1,
+        "height_a_pow_n": [
+          1,
+          2,
+          3
+        ],
+        "min_hc_for_witness": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "a": "1/2",
+        "checker_height": 1,
+        "height_a_pow_n": [
+          1,
+          2,
+          3
+        ],
+        "min_hc_for_witness": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "a": "3",
+        "checker_height": 2,
+        "height_a_pow_n": [
+          2,
+          4,
+          5
+        ],
+        "min_hc_for_witness": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "a": "3/2",
+        "checker_height": 1,
+        "height_a_pow_n": [
+          1,
+          2,
+          3
+        ],
+        "min_hc_for_witness": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "a": "-2",
+        "checker_height": 1,
+        "height_a_pow_n": [
+          1,
+          2,
+          3
+        ],
+        "min_hc_for_witness": [
+          1,
+          1,
+          1
+        ]
+      },
+      {
+        "a": "5/4",
+        "checker_height": 2,
+        "height_a_pow_n": [
+          2,
+          4,
+          6
+        ],
+        "min_hc_for_witness": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "a": "1/4",
+        "checker_height": 2,
+        "height_a_pow_n": [
+          2,
+          4,
+          6
+        ],
+        "min_hc_for_witness": [
+          2,
+          2,
+          2
+        ]
+      },
+      {
+        "a": "1",
+        "checker_height": 0,
+        "height_a_pow_n": [
+          0,
+          0,
+          0
+        ],
+        "min_hc_for_witness": [
+          0,
+          0,
+          0
+        ]
+      }
+    ],
+    "zero_target": [
+      {
+        "X": "I2",
+        "n": 1,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/2"
+      },
+      {
+        "X": "I2",
+        "n": 1,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/4"
+      },
+      {
+        "X": "I2",
+        "n": 1,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/8"
+      },
+      {
+        "X": "I2",
+        "n": 1,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/16"
+      },
+      {
+        "X": "I2",
+        "n": 2,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/4"
+      },
+      {
+        "X": "I2",
+        "n": 2,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/16"
+      },
+      {
+        "X": "I2",
+        "n": 2,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/64"
+      },
+      {
+        "X": "I2",
+        "n": 2,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/256"
+      },
+      {
+        "X": "I2",
+        "n": 3,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/8"
+      },
+      {
+        "X": "I2",
+        "n": 3,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/64"
+      },
+      {
+        "X": "I2",
+        "n": 3,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/512"
+      },
+      {
+        "X": "I2",
+        "n": 3,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/4096"
+      },
+      {
+        "X": "I2",
+        "n": 4,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/16"
+      },
+      {
+        "X": "I2",
+        "n": 4,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/256"
+      },
+      {
+        "X": "I2",
+        "n": 4,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/4096"
+      },
+      {
+        "X": "I2",
+        "n": 4,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/65536"
+      },
+      {
+        "X": "J2",
+        "n": 1,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/2"
+      },
+      {
+        "X": "J2",
+        "n": 1,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/4"
+      },
+      {
+        "X": "J2",
+        "n": 1,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/8"
+      },
+      {
+        "X": "J2",
+        "n": 1,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/16"
+      },
+      {
+        "X": "J2",
+        "n": 2,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/4"
+      },
+      {
+        "X": "J2",
+        "n": 2,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/16"
+      },
+      {
+        "X": "J2",
+        "n": 2,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/64"
+      },
+      {
+        "X": "J2",
+        "n": 2,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/256"
+      },
+      {
+        "X": "J2",
+        "n": 3,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/8"
+      },
+      {
+        "X": "J2",
+        "n": 3,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/64"
+      },
+      {
+        "X": "J2",
+        "n": 3,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/512"
+      },
+      {
+        "X": "J2",
+        "n": 3,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/4096"
+      },
+      {
+        "X": "J2",
+        "n": 4,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/16"
+      },
+      {
+        "X": "J2",
+        "n": 4,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/256"
+      },
+      {
+        "X": "J2",
+        "n": 4,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/4096"
+      },
+      {
+        "X": "J2",
+        "n": 4,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/65536"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 1,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/2"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 1,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/4"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 1,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/8"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 1,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/16"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 2,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/4"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 2,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/16"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 2,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/64"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 2,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/256"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 3,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/8"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 3,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "8",
+        "bound": "1/64"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 3,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "8",
+        "bound": "1/512"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 3,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "8",
+        "bound": "1/4096"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 4,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "8",
+        "bound": "1/16"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 4,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/256"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 4,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/4096"
+      },
+      {
+        "X": "diag(2,1)",
+        "n": 4,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/65536"
+      },
+      {
+        "X": "2I2",
+        "n": 1,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/2"
+      },
+      {
+        "X": "2I2",
+        "n": 1,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/4"
+      },
+      {
+        "X": "2I2",
+        "n": 1,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/8"
+      },
+      {
+        "X": "2I2",
+        "n": 1,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/16"
+      },
+      {
+        "X": "2I2",
+        "n": 2,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/4"
+      },
+      {
+        "X": "2I2",
+        "n": 2,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/16"
+      },
+      {
+        "X": "2I2",
+        "n": 2,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/64"
+      },
+      {
+        "X": "2I2",
+        "n": 2,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/256"
+      },
+      {
+        "X": "2I2",
+        "n": 3,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/8"
+      },
+      {
+        "X": "2I2",
+        "n": 3,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "8",
+        "bound": "1/64"
+      },
+      {
+        "X": "2I2",
+        "n": 3,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "8",
+        "bound": "1/512"
+      },
+      {
+        "X": "2I2",
+        "n": 3,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "8",
+        "bound": "1/4096"
+      },
+      {
+        "X": "2I2",
+        "n": 4,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/16"
+      },
+      {
+        "X": "2I2",
+        "n": 4,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/256"
+      },
+      {
+        "X": "2I2",
+        "n": 4,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/4096"
+      },
+      {
+        "X": "2I2",
+        "n": 4,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/65536"
+      },
+      {
+        "X": "4I2",
+        "n": 1,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/2"
+      },
+      {
+        "X": "4I2",
+        "n": 1,
+        "c": 2,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/4"
+      },
+      {
+        "X": "4I2",
+        "n": 1,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/8"
+      },
+      {
+        "X": "4I2",
+        "n": 1,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/16"
+      },
+      {
+        "X": "4I2",
+        "n": 2,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/4"
+      },
+      {
+        "X": "4I2",
+        "n": 2,
+        "c": 2,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/16"
+      },
+      {
+        "X": "4I2",
+        "n": 2,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/64"
+      },
+      {
+        "X": "4I2",
+        "n": 2,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/256"
+      },
+      {
+        "X": "4I2",
+        "n": 3,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/8"
+      },
+      {
+        "X": "4I2",
+        "n": 3,
+        "c": 2,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/64"
+      },
+      {
+        "X": "4I2",
+        "n": 3,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "64",
+        "bound": "1/512"
+      },
+      {
+        "X": "4I2",
+        "n": 3,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "64",
+        "bound": "1/4096"
+      },
+      {
+        "X": "4I2",
+        "n": 4,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/16"
+      },
+      {
+        "X": "4I2",
+        "n": 4,
+        "c": 2,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "0",
+        "bound": "1/256"
+      },
+      {
+        "X": "4I2",
+        "n": 4,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "256",
+        "bound": "1/4096"
+      },
+      {
+        "X": "4I2",
+        "n": 4,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "256",
+        "bound": "1/65536"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 1,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/2",
+        "bound": "1/2"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 1,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/2",
+        "bound": "1/4"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 1,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/2",
+        "bound": "1/8"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 1,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/2",
+        "bound": "1/16"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 2,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/4",
+        "bound": "1/4"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 2,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/4",
+        "bound": "1/16"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 2,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/4",
+        "bound": "1/64"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 2,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/4",
+        "bound": "1/256"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 3,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/8",
+        "bound": "1/8"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 3,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/8",
+        "bound": "1/64"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 3,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/8",
+        "bound": "1/512"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 3,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/8",
+        "bound": "1/4096"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 4,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/16",
+        "bound": "1/16"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 4,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/16",
+        "bound": "1/256"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 4,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/16",
+        "bound": "1/4096"
+      },
+      {
+        "X": "(1/2)I2",
+        "n": 4,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/16",
+        "bound": "1/65536"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 1,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/4",
+        "bound": "1/2"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 1,
+        "c": 2,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/4",
+        "bound": "1/4"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 1,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/4",
+        "bound": "1/8"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 1,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/4",
+        "bound": "1/16"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 2,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/16",
+        "bound": "1/4"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 2,
+        "c": 2,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/16",
+        "bound": "1/16"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 2,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/16",
+        "bound": "1/64"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 2,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/16",
+        "bound": "1/256"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 3,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/64",
+        "bound": "1/8"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 3,
+        "c": 2,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/64",
+        "bound": "1/64"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 3,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/64",
+        "bound": "1/512"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 3,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/64",
+        "bound": "1/4096"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 4,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/256",
+        "bound": "1/16"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 4,
+        "c": 2,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/256",
+        "bound": "1/256"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 4,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/256",
+        "bound": "1/4096"
+      },
+      {
+        "X": "(1/4)J2",
+        "n": 4,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1/256",
+        "bound": "1/65536"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 1,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/2",
+        "bound": "1/2"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 1,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/4"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 1,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/8"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 1,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/16"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 2,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "1",
+        "bound": "1/4"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 2,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/16"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 2,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/64"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 2,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/256"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 3,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "2",
+        "bound": "1/8"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 3,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "8",
+        "bound": "1/64"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 3,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "8",
+        "bound": "1/512"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 3,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "8",
+        "bound": "1/4096"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 4,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "4",
+        "bound": "1/16"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 4,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/256"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 4,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/4096"
+      },
+      {
+        "X": "diag(2,1/2)",
+        "n": 4,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "16",
+        "bound": "1/65536"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 1,
+        "c": 1,
+        "feasible": true,
+        "checker": true,
+        "max_abs_L": "1/2",
+        "bound": "1/2"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 1,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "3/2",
+        "bound": "1/4"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 1,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "3/2",
+        "bound": "1/8"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 1,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "3/2",
+        "bound": "1/16"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 2,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "7/4",
+        "bound": "1/4"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 2,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "9/4",
+        "bound": "1/16"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 2,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "9/4",
+        "bound": "1/64"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 2,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "9/4",
+        "bound": "1/256"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 3,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "27/8",
+        "bound": "1/8"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 3,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "27/8",
+        "bound": "1/64"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 3,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "27/8",
+        "bound": "1/512"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 3,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "27/8",
+        "bound": "1/4096"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 4,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "81/16",
+        "bound": "1/16"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 4,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "81/16",
+        "bound": "1/256"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 4,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "81/16",
+        "bound": "1/4096"
+      },
+      {
+        "X": "(3/2)I2",
+        "n": 4,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "81/16",
+        "bound": "1/65536"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 1,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "3/4",
+        "bound": "1/2"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 1,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "5/4",
+        "bound": "1/4"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 1,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "5/4",
+        "bound": "1/8"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 1,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "5/4",
+        "bound": "1/16"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 2,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "25/16",
+        "bound": "1/4"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 2,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "25/16",
+        "bound": "1/16"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 2,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "25/16",
+        "bound": "1/64"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 2,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "25/16",
+        "bound": "1/256"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 3,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "125/64",
+        "bound": "1/8"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 3,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "125/64",
+        "bound": "1/64"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 3,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "125/64",
+        "bound": "1/512"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 3,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "125/64",
+        "bound": "1/4096"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 4,
+        "c": 1,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "625/256",
+        "bound": "1/16"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 4,
+        "c": 2,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "625/256",
+        "bound": "1/256"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 4,
+        "c": 3,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "625/256",
+        "bound": "1/4096"
+      },
+      {
+        "X": "(5/4)I2",
+        "n": 4,
+        "c": 4,
+        "feasible": false,
+        "checker": false,
+        "max_abs_L": "625/256",
+        "bound": "1/65536"
+      }
+    ],
+    "copy_budget": [
+      {
+        "epsilon": "1/4",
+        "n": 1,
+        "two_to_eps_n_float": 1.189207,
+        "max_copies": 1,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": true
+      },
+      {
+        "epsilon": "1/4",
+        "n": 2,
+        "two_to_eps_n_float": 1.414214,
+        "max_copies": 1,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": true
+      },
+      {
+        "epsilon": "1/4",
+        "n": 3,
+        "two_to_eps_n_float": 1.681793,
+        "max_copies": 1,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": true
+      },
+      {
+        "epsilon": "1/4",
+        "n": 4,
+        "two_to_eps_n_float": 2.0,
+        "max_copies": 2,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": null
+      },
+      {
+        "epsilon": "1/2",
+        "n": 1,
+        "two_to_eps_n_float": 1.414214,
+        "max_copies": 1,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": true
+      },
+      {
+        "epsilon": "1/2",
+        "n": 2,
+        "two_to_eps_n_float": 2.0,
+        "max_copies": 2,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": true
+      },
+      {
+        "epsilon": "1/2",
+        "n": 3,
+        "two_to_eps_n_float": 2.828427,
+        "max_copies": 2,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": true
+      },
+      {
+        "epsilon": "1/2",
+        "n": 4,
+        "two_to_eps_n_float": 4.0,
+        "max_copies": 4,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": null
+      },
+      {
+        "epsilon": "1",
+        "n": 1,
+        "two_to_eps_n_float": 2.0,
+        "max_copies": 2,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": true
+      },
+      {
+        "epsilon": "1",
+        "n": 2,
+        "two_to_eps_n_float": 4.0,
+        "max_copies": 4,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": true
+      },
+      {
+        "epsilon": "1",
+        "n": 3,
+        "two_to_eps_n_float": 8.0,
+        "max_copies": 8,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": true
+      },
+      {
+        "epsilon": "1",
+        "n": 4,
+        "two_to_eps_n_float": 16.0,
+        "max_copies": 16,
+        "accept_at_max": true,
+        "reject_at_max_plus_1": null
+      }
+    ],
+    "float_budget_mismatches": [],
+    "float_large_exponent": [
+      {
+        "call": "_within_copy_budget(2, 2.0, 600)",
+        "overflow": false,
+        "float_accepts": true,
+        "call_exact": "_within_copy_budget(2, Fraction(2), 600)",
+        "exact_accepts": true
+      }
+    ],
+    "error_cases": [
+      {
+        "group": "E6_high_only",
+        "case": "X=2I,Y=0,n=1,c=1",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=2I,Y=0,n=1,c=2",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=4I,Y=0,n=1,c=2",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=4I,Y=0,n=1,c=3",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=2I,Y=0,n=2,c=1",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=2I,Y=0,n=2,c=2",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=4I,Y=0,n=2,c=2",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=4I,Y=0,n=2,c=3",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=2I,Y=0,n=3,c=1",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=2I,Y=0,n=3,c=2",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=4I,Y=0,n=3,c=2",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_high_only",
+        "case": "X=4I,Y=0,n=3,c=3",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_low_only",
+        "case": "X=(1/2)I,Y=0,n=1,c=1",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_low_only",
+        "case": "X=(1/2)I,Y=0,n=1,c=2",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_low_only",
+        "case": "X=(1/2)I,Y=0,n=2,c=1",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_low_only",
+        "case": "X=(1/2)I,Y=0,n=2,c=2",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_low_only",
+        "case": "X=(1/2)I,Y=0,n=3,c=1",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_low_only",
+        "case": "X=(1/2)I,Y=0,n=3,c=2",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_both",
+        "case": "X=diag(3,2),Y=I,n=1,c=1,left=diag(1,1/2)",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_both",
+        "case": "X=diag(3,3/2),Y=I,n=1,c=1,left=right=I",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_odd_residual",
+        "case": "X=I+E12,Y=I,n=1,c=1: G=0,L=E12 too large",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_odd_residual",
+        "case": "X=I+E12,Y=I,n=1,c=1: G=E12 not multiple of 2",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_odd_residual",
+        "case": "X=I+2E12,Y=I,n=1,c=1: G=2E12 passes",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_odd_residual",
+        "case": "X=I+2E12,Y=I,n=1,c=1: G=E12 fails divisibility",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_low_threshold",
+        "case": "n=1,t=1/2 (ok)",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_low_threshold",
+        "case": "n=1,t=3/4 (too_large)",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_low_threshold",
+        "case": "n=2,t=1/4 (ok)",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_low_threshold",
+        "case": "n=2,t=5/16 (too_large)",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_fixed_identity_map_3I",
+        "case": "X=3I,Y=I,n=1,G=3^n I-I",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_fixed_identity_map_3I",
+        "case": "X=3I,Y=I,n=2,G=3^n I-I",
+        "expected": true,
+        "checker": true
+      },
+      {
+        "group": "E6_fixed_identity_map_3I",
+        "case": "X=3I,Y=I,n=3,G=3^n I-I",
+        "expected": false,
+        "checker": false
+      },
+      {
+        "group": "E6_fixed_identity_map_3I",
+        "case": "X=3I,Y=I,n=4,G=3^n I-I",
+        "expected": true,
+        "checker": true
+      }
+    ],
+    "three_power_minus_one": [
+      {
+        "n": 1,
+        "3^n-1": 2,
+        "v2": 1,
+        "2^n_divides": true,
+        "checker": true
+      },
+      {
+        "n": 2,
+        "3^n-1": 8,
+        "v2": 3,
+        "2^n_divides": true,
+        "checker": true
+      },
+      {
+        "n": 3,
+        "3^n-1": 26,
+        "v2": 1,
+        "2^n_divides": false,
+        "checker": false
+      },
+      {
+        "n": 4,
+        "3^n-1": 80,
+        "v2": 4,
+        "2^n_divides": true,
+        "checker": true
+      }
+    ],
+    "block_X4": [
+      {
+        "matrix": [
+          [
+            "1",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "1",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "1"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "1"
+          ]
+        ],
+        "U": [
+          [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "1",
+            "0",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1",
+            "0"
+          ]
+        ]
+      }
+    ],
+    "block_diagonal_restriction": [
+      {
+        "n": 1,
+        "c": 1,
+        "dim": 4,
+        "checker": true
+      },
+      {
+        "n": 1,
+        "c": 2,
+        "dim": 4,
+        "checker": true
+      },
+      {
+        "n": 2,
+        "c": 1,
+        "dim": 16,
+        "checker": true
+      },
+      {
+        "n": 2,
+        "c": 2,
+        "dim": 16,
+        "checker": true
+      },
+      {
+        "n": 3,
+        "c": 1,
+        "dim": 64,
+        "checker": true
+      },
+      {
+        "n": 3,
+        "c": 2,
+        "dim": 64,
+        "checker": true
+      }
+    ],
+    "block_scaling": [
+      {
+        "n": 1,
+        "c": 1,
+        "hc": 2,
+        "checker": true
+      },
+      {
+        "n": 1,
+        "c": 2,
+        "hc": 2,
+        "checker": true
+      },
+      {
+        "n": 2,
+        "c": 1,
+        "hc": 2,
+        "checker": true
+      },
+      {
+        "n": 2,
+        "c": 2,
+        "hc": 2,
+        "checker": true
+      }
+    ],
+    "block_low_error_P": [
+      {
+        "P": [
+          [
+            "1/2",
+            "1/2",
+            "0",
+            "0"
+          ],
+          [
+            "1/2",
+            "1/2",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1/2",
+            "1/2"
+          ],
+          [
+            "0",
+            "0",
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "L": [
+          [
+            "1/2",
+            "-1/2",
+            "0",
+            "0"
+          ],
+          [
+            "-1/2",
+            "1/2",
+            "0",
+            "0"
+          ],
+          [
+            "0",
+            "0",
+            "1/2",
+            "-1/2"
+          ],
+          [
+            "0",
+            "0",
+            "-1/2",
+            "1/2"
+          ]
+        ]
+      }
+    ],
+    "block_low_error_bypass": [
+      {
+        "n": 1,
+        "epsilon": "1/2",
+        "c": 1,
+        "copies": 1,
+        "checker": true,
+        "expected": true
+      },
+      {
+        "n": 1,
+        "epsilon": "1/2",
+        "c": 2,
+        "copies": 1,
+        "checker": false,
+        "expected": false
+      }
+    ],
+    "direct_sum_diff_shape": [
+      {
+        "n": 1,
+        "copies": 2,
+        "dim_Xn": 4,
+        "dim_Yn": 2,
+        "P_equals_Xn": true,
+        "budget_eps1": true,
+        "check_witness": true,
+        "shape_X": [
+          4,
+          4
+        ],
+        "shape_Y": [
+          2,
+          2
+        ]
+      },
+      {
+        "n": 2,
+        "copies": 4,
+        "dim_Xn": 16,
+        "dim_Yn": 4,
+        "P_equals_Xn": true,
+        "budget_eps1": true,
+        "check_witness": true,
+        "shape_X": [
+          4,
+          4
+        ],
+        "shape_Y": [
+          2,
+          2
+        ]
+      },
+      {
+        "n": 3,
+        "copies": 8,
+        "dim_Xn": 64,
+        "dim_Yn": 8,
+        "P_equals_Xn": true,
+        "budget_eps1": true,
+        "check_witness": true,
+        "shape_X": [
+          4,
+          4
+        ],
+        "shape_Y": [
+          2,
+          2
+        ]
+      }
+    ],
+    "exhaustive_height0": [
+      {
+        "Y": "0",
+        "map_pairs_enumerated": 6561,
+        "reachable_residues_mod2": 1,
+        "checker_accepted_0_1_X": 1,
+        "residues": [
+          "0000"
+        ]
+      },
+      {
+        "Y": "I2",
+        "map_pairs_enumerated": 6561,
+        "reachable_residues_mod2": 16,
+        "checker_accepted_0_1_X": 16,
+        "residues": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "0110",
+          "0111",
+          "1000",
+          "1001",
+          "1010",
+          "1011",
+          "1100",
+          "1101",
+          "1110",
+          "1111"
+        ]
+      },
+      {
+        "Y": "J2",
+        "map_pairs_enumerated": 6561,
+        "reachable_residues_mod2": 10,
+        "checker_accepted_0_1_X": 10,
+        "residues": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "1000",
+          "1010",
+          "1100",
+          "1111"
+        ]
+      },
+      {
+        "Y": "E11",
+        "map_pairs_enumerated": 6561,
+        "reachable_residues_mod2": 10,
+        "checker_accepted_0_1_X": 10,
+        "residues": [
+          "0000",
+          "0001",
+          "0010",
+          "0011",
+          "0100",
+          "0101",
+          "1000",
+          "1010",
+          "1100",
+          "1111"
+        ]
+      },
+      {
+        "Y": "2I2",
+        "map_pairs_enumerated": 6561,
+        "reachable_residues_mod2": 1,
+        "checker_accepted_0_1_X": 1,
+        "residues": [
+          "0000"
+        ]
+      }
+    ],
+    "height1_contrast": [
+      {
+        "P": [
+          [
+            "1/2",
+            "1/2"
+          ],
+          [
+            "1/2",
+            "1/2"
+          ]
+        ],
+        "L": [
+          [
+            "1/2",
+            "-1/2"
+          ],
+          [
+            "-1/2",
+            "1/2"
+          ]
+        ]
+      }
+    ],
+    "tensor_three_site": [
+      {
+        "case": "equality+scaling+zero_source n=1",
+        "ok": true
+      },
+      {
+        "case": "equality+scaling+zero_source n=2",
+        "ok": true
+      },
+      {
+        "case": "2*GHZ vs 0 n=1 c=1",
+        "ok": true,
+        "expected": true
+      },
+      {
+        "case": "2*GHZ vs 0 n=1 c=2",
+        "ok": false,
+        "expected": false
+      },
+      {
+        "case": "GHZ vs unit tensor (different formats) n=1 copies=2",
+        "ok": true
+      }
+    ],
+    "height_convention": [
+      {
+        "a": "3/2",
+        "n": 1,
+        "(3/2)^n": "3/2",
+        "paper_height": 1,
+        "checker_dyadic_height": 1,
+        "min_hc_ceil": 1,
+        "checker_accepts_at_min": true,
+        "checker_rejects_below_min": true
+      },
+      {
+        "a": "3/2",
+        "n": 2,
+        "(3/2)^n": "9/4",
+        "paper_height": 2,
+        "checker_dyadic_height": 2,
+        "min_hc_ceil": 1,
+        "checker_accepts_at_min": true,
+        "checker_rejects_below_min": true
+      },
+      {
+        "a": "3/2",
+        "n": 3,
+        "(3/2)^n": "27/8",
+        "paper_height": 3,
+        "checker_dyadic_height": 3,
+        "min_hc_ceil": 1,
+        "checker_accepts_at_min": true,
+        "checker_rejects_below_min": true
+      },
+      {
+        "a": "3/2",
+        "n": 4,
+        "(3/2)^n": "81/16",
+        "paper_height": 4,
+        "checker_dyadic_height": 4,
+        "min_hc_ceil": 1,
+        "checker_accepts_at_min": true,
+        "checker_rejects_below_min": true
+      }
+    ],
+    "height_agreement": [
+      {
+        "grid": "num/2^d, |num|<=24, d<=5",
+        "num_points": 294,
+        "points_differing": 0
+      }
+    ]
+  }
+}

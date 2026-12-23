@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "project": "higher-cost",
+  "basis": "OpenAI ATG 2026-12-11 plus the 2026-12-14 follow-up",
+  "entries": [
+    {
+      "id": "definition-5.1",
+      "source": "OpenAI ATG 2026-12-11, Definition 5.1, p.12",
+      "source_file": "../tmp/atg/main.tex",
+      "source_label": "modular:def:modorder",
+      "lean_file": "lean/ATGTensor.lean",
+      "declarations": [
+        "ModularLE",
+        "IsWitness",
+        "DyadicHeightLE",
+        "tensorPower",
+        "directCopies",
+        "restrict",
+        "HighError",
+        "LowError"
+      ],
+      "status": "formalized",
+      "notes": "Definition layer; finite witness checker in Python; modularLE_refl and modularLE_zero are proved."
+    },
+    {
+      "id": "frobenius-error-layer",
+      "source": "OpenAI ATG 2026-12-11, Theorem 2.1 hypothesis",
+      "source_file": "../tmp/atg/main.tex",
+      "source_label": "thm:robust-cut-rank",
+      "lean_file": "lean/ATGTensor.lean",
+      "declarations": [
+        "frobeniusNormSq",
+        "frobeniusNorm",
+        "FrobeniusErrorLE",
+        "frobeniusNormSq_eq_zero_iff",
+        "FrobeniusErrorLE_mono_epsilon"
+      ],
+      "status": "formalized",
+      "notes": "Norm/error definitions and basic lemmas; no general rank theorem here."
+    },
+    {
+      "id": "theorem-2.1-no-high-error",
+      "source": "OpenAI ATG 2026-12-11, Theorem 2.1, p.6, special case Y=I_r and G=0",
+      "source_file": "../tmp/atg/main.tex",
+      "source_label": "thm:robust-cut-rank",
+      "lean_file": "lean/ATGRankBound.lean",
+      "declarations": [
+        "rank_bound_no_high_error",
+        "sub_rank_le_frobSq_one_sub"
+      ],
+      "status": "partial",
+      "notes": "Proof gives the stronger bound R >= (1-epsilon^2) r; general G != 0 is not covered."
+    },
+    {
+      "id": "theorem-2.1-determinant-tools",
+      "source": "OpenAI ATG 2026-12-11, Theorem 2.1, p.6, minor bounds",
+      "source_file": "../tmp/atg/main.tex",
+      "source_label": "thm:robust-cut-rank",
+      "lean_file": "lean/ATGRankBound.lean",
+      "declarations": [
+        "abs_det_le_frob",
+        "exists_submatrix_det_ne_zero",
+        "det_row_scale",
+        "det_eq_sum_perm",
+        "det_add_eq_sum_powerset",
+        "frobSq_submatrix_le",
+        "frobSq_one_submatrix_le",
+        "norm_eq_sqrt_frobSq",
+        "sqrt_frobSq_add_le",
+        "sqrt_frobSq_sub_le",
+        "abs_det_one_sub_le",
+        "rank_lower_of_pow_le",
+        "rank_lower_of_det_bounds"
+      ],
+      "status": "formalized",
+      "notes": "Tools used for the minor upper/lower bounds; not the theorem assembly."
+    },
+    {
+      "id": "theorem-2.1-divisibility",
+      "source": "OpenAI ATG 2026-12-11, Theorem 2.1, p.6, divisibility expansion",
+      "source_file": "../tmp/atg/main.tex",
+      "source_label": "thm:robust-cut-rank",
+      "lean_file": "lean/ATGDivisibility.lean",
+      "declarations": [
+        "det_eq_int_mul_pow",
+        "det_eq_int_mul_zpow",
+        "pow_le_abs_det",
+        "minor_bound_of_det_le"
+      ],
+      "status": "formalized",
+      "notes": "Assumes the entrywise dyadic/divisible hypotheses and rank Z <= R <= s."
+    },
+    {
+      "id": "theorem-2.1-full",
+      "source": "OpenAI ATG 2026-12-11, Theorem 2.1, p.6",
+      "source_file": "../tmp/atg/main.tex",
+      "source_label": "thm:robust-cut-rank",
+      "lean_file": null,
+      "declarations": [],
+      "status": "open",
+      "notes": "Missing minor selection, submatrix rank transport, Frobenius upper bound, log2 algebra, and general shared-index reduction."
+    },
+    {
+      "id": "theorem-2.1-identity-general",
+      "source": "OpenAI ATG 2026-12-11, Theorem 2.1, p.6, special case Y=I_r with general G",
+      "source_file": "../tmp/atg/main.tex",
+      "source_label": "thm:robust-cut-rank",
+      "lean_file": "lean/ATGAssembly.lean",
+      "declarations": [
+        "rank_bound_identity",
+        "rank_lower_of_minor",
+        "rank_lower_of_frob_error"
+      ],
+      "status": "partial",
+      "notes": "Proves the identity-flattening case with arbitrary divisible G and Frobenius error; general shared-index product reduction remains open."
+    },
+    {
+      "id": "block-tensor-model",
+      "source": "Our finite block model of shared-index tensors (Theorem 2.1 block class)",
+      "lean_file": "lean/BlockClosure.lean",
+      "declarations": [
+        "blockTensor_rank",
+        "blockTensor_row_eq_iff",
+        "blockTensor_zero_error_rank_bound",
+        "blockTensor_eq_product"
+      ],
+      "status": "partial",
+      "notes": "Proves rank=d and the zero-error rank bound for the block model; not the general Theorem 2.1."
+    },
+    {
+      "id": "theorem-2.1-block-and-two-site",
+      "source": "OpenAI ATG 2026-12-11, Theorem 2.1, p.6, block-type and two-site shared-index cuts",
+      "source_file": "../tmp/atg/main.tex",
+      "source_label": "thm:robust-cut-rank",
+      "lean_file": "lean/ATGGeneralY.lean",
+      "declarations": [
+        "rank_bound_of_jBlock",
+        "rank_bound_of_blockMatrix",
+        "rank_bound_twoSite",
+        "rank_bound_twoSite_prod",
+        "rank_bound_of_block_embedding"
+      ],
+      "status": "partial",
+      "notes": "Proves the block-type J⊗I_r case and the full two-site shared-index product case; embedding interface deletes zero rows/columns. Arbitrary general-cut reduction remains open."
+    },
+    {
+      "id": "simultaneous-adelic-theorem-1.3",
+      "source": "OpenAI 2026-12-14, Simultaneous adelic comparison, Theorem 1.3, p.3",
+      "source_file": "../tmp/atg/simultaneous_adelic_main.tex",
+      "source_label": "thm:A3",
+      "lean_file": null,
+      "declarations": [],
+      "status": "open",
+      "notes": "Official follow-up; H, local probability laws, and the global/adelic comparison are not formalized."
+    },
+    {
+      "id": "definition-16.1-polynomial-certificate",
+      "source": "OpenAI ATG 2026-12-11, Definition 16.1, p.76",
+      "source_file": "../tmp/atg/main.tex",
+      "source_label": "def:A-certificate",
+      "lean_file": null,
+      "declarations": [],
+      "status": "open",
+      "notes": "No polynomial certificate formalization yet."
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+title: "higher-cost: Lean 4 slices and research notes around arithmetic tensor geometry"
+type: software
+authors:
+  - name: "higher-cost contributors"
+version: "0.1.0"
+license: MIT
+repository-code: "https://github.com/l9i98672/higher-cost"
+abstract: "Lean 4 formalization slices, finite witness tools, and research notes around arithmetic tensor geometry (ATG)."

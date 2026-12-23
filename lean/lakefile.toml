@@ -1,0 +1,229 @@
+name = "higher_cost"
+version = "0.1.0"
+defaultTargets = [
+  "OmegaClosure",
+  "PowerSetLift",
+  "KleeneIteration",
+  "TransfiniteIteration",
+  "NonMonotone",
+  "OrbitFamily",
+  "Hierarchy",
+  "RelationCost",
+  "Reachability",
+  "OmegaReach",
+  "ClosureLFP",
+  "ReachabilityKleene",
+  "FiniteOrbit",
+  "ClosureOperator",
+  "MonotoneClosure",
+  "MonotoneClosureOrdinal",
+  "UnionPreserving",
+  "PowerTower",
+  "TuringModel",
+  "AbstractInterpretation",
+  "AbstractFixedPoint",
+  "GreatestFixedPoint",
+  "ExtendedIntervalLattice",
+  "GameSemantics",
+  "StrategyCertificate",
+  "AttractorStrategy",
+  "InfiniteGame",
+  "NestedFixedPoint",
+  "MuCalculusSemantics",
+  "MuCalculusFixedPoint",
+  "MuCalculusMonotone",
+  "MuCalculusFinite",
+  "InfiniteStrategyCertificate",
+  "OrdinalStrategyCertificate",
+  "InfiniteAttractorStrategy",
+  "GameMuFormula",
+  "OrdinalTower",
+  "OrdinalTowerBridge",
+  "BlockClosure",
+  "ATGTensor",
+  "ATGRankBound",
+  "ATGDivisibility",
+  "ATGAssembly",
+  "ATGGeneralY",
+]
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.36.0"
+
+[[lean_lib]]
+name = "OmegaClosure"
+allowNonModules = true
+
+[[lean_lib]]
+name = "PowerSetLift"
+allowNonModules = true
+
+[[lean_lib]]
+name = "KleeneIteration"
+allowNonModules = true
+
+[[lean_lib]]
+name = "TransfiniteIteration"
+allowNonModules = true
+
+[[lean_lib]]
+name = "NonMonotone"
+allowNonModules = true
+
+[[lean_lib]]
+name = "OrbitFamily"
+allowNonModules = true
+
+[[lean_lib]]
+name = "Hierarchy"
+allowNonModules = true
+
+[[lean_lib]]
+name = "RelationCost"
+allowNonModules = true
+
+[[lean_lib]]
+name = "Reachability"
+allowNonModules = true
+
+[[lean_lib]]
+name = "OmegaReach"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ClosureLFP"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ReachabilityKleene"
+allowNonModules = true
+
+[[lean_lib]]
+name = "FiniteOrbit"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ClosureOperator"
+allowNonModules = true
+
+[[lean_lib]]
+name = "MonotoneClosure"
+allowNonModules = true
+
+[[lean_lib]]
+name = "MonotoneClosureOrdinal"
+allowNonModules = true
+
+[[lean_lib]]
+name = "UnionPreserving"
+allowNonModules = true
+
+[[lean_lib]]
+name = "PowerTower"
+allowNonModules = true
+
+[[lean_lib]]
+name = "TuringModel"
+allowNonModules = true
+
+[[lean_lib]]
+name = "AbstractInterpretation"
+allowNonModules = true
+
+[[lean_lib]]
+name = "AbstractFixedPoint"
+allowNonModules = true
+
+[[lean_lib]]
+name = "GreatestFixedPoint"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ExtendedIntervalLattice"
+allowNonModules = true
+
+[[lean_lib]]
+name = "GameSemantics"
+allowNonModules = true
+
+[[lean_lib]]
+name = "StrategyCertificate"
+allowNonModules = true
+
+[[lean_lib]]
+name = "AttractorStrategy"
+allowNonModules = true
+
+[[lean_lib]]
+name = "InfiniteGame"
+allowNonModules = true
+
+[[lean_lib]]
+name = "NestedFixedPoint"
+allowNonModules = true
+
+[[lean_lib]]
+name = "MuCalculusSemantics"
+allowNonModules = true
+
+[[lean_lib]]
+name = "MuCalculusFixedPoint"
+allowNonModules = true
+
+[[lean_lib]]
+name = "MuCalculusMonotone"
+allowNonModules = true
+
+[[lean_lib]]
+name = "MuCalculusFinite"
+allowNonModules = true
+
+[[lean_lib]]
+name = "InfiniteStrategyCertificate"
+allowNonModules = true
+
+[[lean_lib]]
+name = "OrdinalStrategyCertificate"
+allowNonModules = true
+
+[[lean_lib]]
+name = "InfiniteAttractorStrategy"
+allowNonModules = true
+
+[[lean_lib]]
+name = "GameMuFormula"
+allowNonModules = true
+
+[[lean_lib]]
+name = "OrdinalTower"
+allowNonModules = true
+
+[[lean_lib]]
+name = "OrdinalTowerBridge"
+allowNonModules = true
+
+[[lean_lib]]
+name = "BlockClosure"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ATGTensor"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ATGRankBound"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ATGDivisibility"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ATGAssembly"
+allowNonModules = true
+
+[[lean_lib]]
+name = "ATGGeneralY"
+allowNonModules = true
