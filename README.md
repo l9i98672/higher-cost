@@ -20,6 +20,8 @@ pieces are proved, and keep the source-to-Lean map machine-checkable.
   Theorem 2.1.
 - [REPORT.md](REPORT.md) — the longer research report, including the
   set-valued/closure side of the repository.
+- [ORIGINALITY.md](ORIGINALITY.md) — honest audit of what is formalization
+  versus potentially original research, and candidate original problems.
 - [INVENTORY.md](INVENTORY.md) — full file inventory and historical context.
 
 ## What is proved here (2026-12-23 snapshot)
