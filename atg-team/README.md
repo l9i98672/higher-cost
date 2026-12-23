@@ -115,3 +115,13 @@ Theorem 16.4 / 16.7 及完整谱函数/数域传递理论均未形式化。
 - 证明 `sharedY_eq_tensorProduct` 及 Frobenius 乘积公式；
 - 证明与 `tensorPower` / `directCopies` / `restrict` 的基本连接；
 - 代码已集成到 `lean/ATGTensorAlgebra.lean`。
+
+## 11. Dec 14 标量 adelic 预热
+
+`adelic-prelude-attempt.md`（task-48）：
+
+- 用 `padicValRat` 定义 `padicAbs`；
+- 证明有理数乘积公式与全素数 `tsum` 版本；
+- 证明 `scalar_adelic_sum_zero`（λ=1 的标量 adelic 等式）；
+- 主 Theorem 1.3 的 H、局部概率律和期望亏损仍未形式化；
+- 代码已集成到 `lean/AdelicPrelude.lean`。

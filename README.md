@@ -24,7 +24,7 @@ pieces are proved, and keep the source-to-Lean map machine-checkable.
 
 ## What is proved here (2026-12-23 snapshot)
 
-The repository has 47 Lean files (Lean 4.36.0 + Mathlib v4.36.0) and
+The repository has 48 Lean files (Lean 4.36.0 + Mathlib v4.36.0) and
 56 Python tests. The ATG-facing highlights are:
 
 | Result | Lean file | Status |
@@ -39,6 +39,7 @@ The repository has 47 Lean files (Lean 4.36.0 + Mathlib v4.36.0) and
 | Theorem 2.1, arbitrary finite cut of a shared-index product | `lean/ATGGeneralCut.lean` | Proved matrix-level: `rank_bound_generalCut`, `rank_bound_generalCut_prod` |
 | Theorem 2.1, `ATGTensor.Tensor` value-layer bridge | `lean/ATGTensorBridge.lean` | Proved: `rank_bound_generalCut_tensor`, `frobSq_cutFlatten`, `cutFlatten_sharedY` |
 | `D_I(d)` and tensor product of shared-index factors | `lean/ATGTensorAlgebra.lean` | Proved: `sharedD`, `tensorProduct`, `sharedY_eq_tensorProduct` |
+| Scalar adelic prelude for the Dec 14 follow-up | `lean/AdelicPrelude.lean` | Proved: rational product formula, `scalar_adelic_sum_zero` |
 | Block-tensor closure / rank / cost model | `lean/BlockClosure.lean` | Proved for the block model |
 
 The key identity-flattening statement is:
@@ -63,8 +64,8 @@ theorem rank_bound_identity
   `ATGTensorAlgebra.lean`. `tensorPower`/`directCopies` are special cases of
   this more general `tensorProduct` language; no claim is made about
   `LowError` beyond its existing definition.
-- **OpenAI 2026-12-14 follow-up** *Simultaneous adelic comparison and
-  arithmetic tensor geometry*, Theorem 1.3, is not formalized.
+- **OpenAI 2026-12-14 follow-up** Theorem 1.3 is not formalized; only the
+  scalar rational product-formula prelude is in `AdelicPrelude.lean`.
 - **Definition 16.1 polynomial certificates** and the later spectral/number-
   field transfer theory are not formalized.
 - No claim of a complete infinite or transfinite semantics for arbitrary
@@ -107,6 +108,8 @@ the two central ATG files are `ATGAssembly.lean` and `ATGGeneralY.lean`.
   Frobenius norm bridge, and Tensor-value Theorem 2.1.
 - `lean/ATGTensorAlgebra.lean` — `D_I(d)` (`sharedD`), `tensorProduct`,
   `sharedY_eq_tensorProduct`, and algebraic laws for tensor operations.
+- `lean/AdelicPrelude.lean` — rational p-adic absolute values and the scalar
+  product formula (a prelude for the Dec 14 Theorem 1.3).
 - `lean/BlockClosure.lean` — block-tensor closure/cost model.
 - `statement_map` machinery: `statement_map.json`, `verify_statement_map.py`,
   `test_statement_map.py`.

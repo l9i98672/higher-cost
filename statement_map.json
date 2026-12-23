@@ -159,6 +159,23 @@
       "notes": "Official follow-up; H, local probability laws, and the global/adelic comparison are not formalized."
     },
     {
+      "id": "simultaneous-adelic-scalar",
+      "source": "OpenAI 2026-12-14, Simultaneous adelic comparison, Theorem 1.3, p.3, scalar/product-formula equality",
+      "source_file": "../tmp/atg/simultaneous_adelic_main.tex",
+      "source_label": "thm:A3",
+      "lean_file": "lean/AdelicPrelude.lean",
+      "declarations": [
+        "padicAbs",
+        "padicAbs_mul",
+        "prod_padicAbs_rat",
+        "log_product_formula",
+        "scalar_adelic_sum_zero",
+        "scalar_adelic_tsum_zero"
+      ],
+      "status": "partial",
+      "notes": "Scalar rational product formula and the lambda=1 local loss sum are proved. H, local probability laws, expectations, and the full Theorem 1.3 remain open."
+    },
+    {
       "id": "definition-16.1-polynomial-certificate",
       "source": "OpenAI ATG 2026-12-11, Definition 16.1, p.76",
       "source_file": "../tmp/atg/main.tex",

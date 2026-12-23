@@ -70,3 +70,15 @@ P_\lambda(T)\le H(T),
 2. 先完成 Dec 11 `Theorem 2.1` 的主定理拼装；
 3. 再决定是扩展 Dec 11 的谱函数/传递理论，还是转向 Dec 14 的 adelic
    comparison；不要同时开两个大工程。
+
+## 已开始的 Lean 预热（2026-12-23）
+
+`lean/AdelicPrelude.lean` 已完成标量部分：
+
+- `padicAbs p q = p^(-padicValRat p q)`；
+- 有理数有限素数乘积公式 `prod_padicAbs_rat`；
+- 全素数 `tsum` 版本 `scalar_adelic_tsum_zero`；
+- `scalar_adelic_sum_zero`：λ=1 的 `∑_v -log|c|_v = 0`。
+
+这还不是 Theorem 1.3：`H`、局部概率律 `P_λ`、期望亏损与
+数域位点权重都未形式化。

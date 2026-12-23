@@ -317,6 +317,11 @@ The remaining algebraic step is to express `sharedY` via
 and proves `sharedY_eq_tensorProduct`; `tensorPower`/`directCopies` are
 connected as special cases. The Theorem 2.1 value layer for shared-index
 products is complete.
+
+`AdelicPrelude.lean` is the scalar prelude to the Dec 14 official follow-up:
+it defines `padicAbs`, proves the rational product formula and
+`scalar_adelic_sum_zero`. The full Dec 14 Theorem 1.3 (geometric functional,
+local probability laws, adelic comparison) remains open.
 `blockTensor_row_eq_iff` identifies when two rows of the block tensor are
 equal (exactly when their joint block indices agree).
 For rectangular domains, `blockImageRect` is the corresponding relation
