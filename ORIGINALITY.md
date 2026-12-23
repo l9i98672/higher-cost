@@ -135,4 +135,7 @@ Round 1 literature/finite search is recorded in
 - C3 finite search shows singleton observations do not determine monotone
   operators (already at n=2), so it is not a strong novelty target;
 - C5 (f2toy price-family collisions / deck) looks like the most concrete
-  currently available vein, pending a literature check.
+  currently available vein. A first literature orientation and a random D1
+  deck search (24,000 graphs for n=8..11, 0 collisions) are recorded in
+  [ORIGINALITY_SEARCH.md](ORIGINALITY_SEARCH.md) §6; this is negative finite
+  evidence, not a proof of completeness.

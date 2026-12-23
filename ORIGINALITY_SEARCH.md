@@ -128,3 +128,39 @@ invariants**, starting with:
    explicit search bounds;
 3. one-page write-up: definitions, counterexamples, known facts, and one
    sharply stated open conjecture.
+
+## 6. C5 first follow-up (including a deck random search)
+
+### Literature orientation
+
+The unit-price invariant is the distribution of induced edge counts
+`e(G[S])`, and the deck D1 forgets even more than the classical
+vertex-deleted subgraph deck. Related literature includes:
+
+- counting small induced subgraphs and the complexity of subgraph counts
+  (e.g. [Counting Small Induced Subgraphs: Hardness via Fourier Analysis](https://arxiv.org/html/2407.07051v3));
+- edge-statistics on large graphs
+  ([Alon et al.](https://ar5iv.labs.arxiv.org/html/1805.06848));
+- the classical reconstruction conjecture and reconstructible invariants
+  ([overview](https://graphsearch.epfl.ch/en/concept/255594)).
+
+I did not find an exact prior use of the f2toy D1/D2 deck invariant in the
+searches above, but this is not a sufficient novelty claim: induced
+subgraph-count distributions and vertex-deck variants are heavily studied.
+The f2toy contribution at present is a concrete finite counterexample pair
+and specific open questions, not a general theorem.
+
+### Random deck search
+
+`search_deck_random.py` samples `G(n,p)` for `n = 8,9,10,11`,
+`p ∈ {0.2, 0.4, 0.6}`, 2000 graphs per case (24,000 graphs total), computes the
+exact D1 histogram-deck, and only checks isomorphism when two decks collide.
+
+Result: **0 D1 collisions in this random sample**.
+
+This is only negative finite evidence; it is far from proving D1 complete
+even for simple graphs. The documented exhaustive checks (all n=8 simple
+graphs; all n≤15 trees; small disconnected unions) remain stronger evidence
+than this random search. A serious next step would be a targeted search for
+a D1/D2 collision on n=9..12 or a structural theorem explaining why D1
+might or might not determine the graph in a restricted class.
