@@ -24,9 +24,13 @@ pieces are proved, and keep the source-to-Lean map machine-checkable.
   versus potentially original research, and candidate original problems.
 - [ORIGINALITY_SEARCH.md](ORIGINALITY_SEARCH.md) — first literature and
   finite-search pass on those candidates.
+- [D1_DECK_SUMMARY.md](D1_DECK_SUMMARY.md) — clean summary of the
+  vertex-deleted induced-edge-count polynomial deck (D1) results and open
+  problems; detailed proofs are in [D1_DECK_PROOF_ATTEMPT.md](D1_DECK_PROOF_ATTEMPT.md).
+- [team/README.md](team/README.md) — D1 team reports and audit trail.
 - [INVENTORY.md](INVENTORY.md) — full file inventory and historical context.
 
-## What is proved here (2026-12-23 snapshot)
+## What is proved here (2026-12-26 snapshot)
 
 The repository has 49 Lean files (Lean 4.36.0 + Mathlib v4.36.0) and
 56 Python tests. The ATG-facing highlights are:
@@ -46,6 +50,12 @@ The repository has 49 Lean files (Lean 4.36.0 + Mathlib v4.36.0) and
 | Scalar adelic prelude for the Dec 14 follow-up | `lean/AdelicPrelude.lean` | Proved: rational product formula, `scalar_adelic_sum_zero` |
 | Scaled scalar losses and abstract tensor-functional interface | `lean/AdelicFunctor.lean` | Proved: `scalar_loss_tsum_zero`, `soft`, `TensorFunctional`, `value_sharedLabel` |
 | Block-tensor closure / rank / cost model | `lean/BlockClosure.lean` | Proved for the block model |
+
+Python-level D1 deck research (not Lean-formalized yet): D1 determines all
+trees of diameter at most 5, all spiders, caterpillars of core length at most
+4, and several restricted diameter-6 classes; see
+[D1_DECK_SUMMARY.md](D1_DECK_SUMMARY.md). The general-tree and general-graph
+questions remain open.
 
 The key identity-flattening statement is:
 
@@ -123,6 +133,8 @@ the two central ATG files are `ATGAssembly.lean` and `ATGGeneralY.lean`.
 - `statement_map` machinery: `statement_map.json`, `verify_statement_map.py`,
   `test_statement_map.py`.
 - `ONLINE_RESEARCH.md` and `SIMULTANEOUS_ADELIC_NOTES.md` — literature notes.
+- `D1_DECK_SUMMARY.md`, `D1_DECK_PROOF_ATTEMPT.md`, and `team/` — D1 deck
+  statements, chronological proof/audit notes, and team reports.
 - `atg-team/` — task reports and attempts; these are process records, not
   all of them are part of the formal theorem surface.
 

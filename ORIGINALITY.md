@@ -138,4 +138,7 @@ Round 1 literature/finite search is recorded in
   currently available vein. A first literature orientation and a random D1
   deck search (24,000 graphs for n=8..11, 0 collisions) are recorded in
   [ORIGINALITY_SEARCH.md](ORIGINALITY_SEARCH.md) §6; this is negative finite
-  evidence, not a proof of completeness.
+  evidence, not a proof of completeness. An exhaustive D1 check of all
+  **274,668** 9-vertex simple graphs also found **0 collisions** (§7).
+  All **19,320** trees on 16 vertices and all **48,629** trees on 17 vertices
+  also have 0 D1 collisions (§8, §9).
